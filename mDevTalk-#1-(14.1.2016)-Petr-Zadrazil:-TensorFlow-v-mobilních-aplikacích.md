@@ -5,7 +5,7 @@ Video: [https://www.youtube.com/watch?v=7jhDYKZ8wqc](https://www.youtube.com/wat
 Slideshare: [http://www.slideshare.net/mdevtalk/petr-zadrail-tensorflow-v-mobilnch-aplikacch](http://www.slideshare.net/mdevtalk/petr-zadrail-tensorflow-v-mobilnch-aplikacch)
 
 
-**Téma: Petr Zadrazil: TensorFlow v mobilních aplikacích**
+**Téma: Petr Zadražil: TensorFlow v mobilních aplikacích**
 
 TensorFlow je špičková knihovna pro umělou inteligenci (AI), kterou Google překvapivě open-sourcoval. V přednášce se dozvíte rychlý úvod do AI a využití TensorFlow. Vše uvidíte na reálném příkladu Android aplikace s TensorFlow, který si pak můžete doma vyzkoušet.
 
