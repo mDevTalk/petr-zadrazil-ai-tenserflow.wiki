@@ -1,3 +1,5 @@
+# mDevTalk #1 (14.1.2016) Petr Zadrazil: TensorFlow v mobilních aplikacích
+
 První přednáška historicky prvního mDevTalku, který proběhl 14. ledna 2016 na FIT ČVUT. 
 
 Video: [https://www.youtube.com/watch?v=7jhDYKZ8wqc](https://www.youtube.com/watch?v=7jhDYKZ8wqc)
